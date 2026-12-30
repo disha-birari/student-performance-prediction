@@ -10,7 +10,7 @@ An end-to-end Machine Learning web application designed to predict and analyze s
 
 ---
 
-## 📋 Table of Content
+## 📋 Table of Contents
 
 - [Overview](#-overview)
 - [Key Features](#-key-features)
